@@ -1,4 +1,4 @@
-""""Question:
+""" Question:
 A hollow rectangle is a rectangle where the borders are filled with '*' and the interior is empty (spaces).
 Input Format
 The first line contains an integer
@@ -45,3 +45,29 @@ Sample Output 3
 *   *
 *   *
 *****
+
+
+"""
+
+
+
+def my_function(n,m):
+    """
+    N = length
+    M = width
+    """
+
+    print('*' * M)
+    for i in range(0,(N//2)):
+        print('*   *')
+    print('*' * M)  
+   
+
+    
+
+if __name__ == "__main__":
+    N = 4
+    M = 5
+    result = my_function(n=N, m=M)
+    
+    
