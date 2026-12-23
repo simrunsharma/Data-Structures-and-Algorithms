@@ -58,6 +58,6 @@ def my_function(test_cases):
 for code in range(ord('A'), ord('Z') + 1):
 
 
-if __name__ == "__main__":
+if__name__ == "__main__":
     tests = [2,7]
     my_function(test_cases=tests)
