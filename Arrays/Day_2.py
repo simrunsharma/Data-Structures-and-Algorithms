@@ -56,6 +56,15 @@ def my_function(test_cases):
 
 
 for code in range(ord('A'), ord('Z') + 1):
+    
+
+
+
+
+    
+
+
+
 
 
 if__name__ == "__main__":
